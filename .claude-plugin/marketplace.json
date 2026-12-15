@@ -1,0 +1,11 @@
+{
+  "name": "marcus-claude-code-plugin",
+  "owner": { "name": "Marcus Belcastro" },
+  "plugins": [
+    {
+      "name": "marcus-claude-code-plugin",
+      "source": "./",
+      "description": "Personal Claude Code plugin with guardrail hooks."
+    }
+  ]
+}

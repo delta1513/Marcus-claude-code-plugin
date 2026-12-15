@@ -1,0 +1,6 @@
+{
+  "name": "marcus-claude-code-plugin",
+  "version": "0.1.0",
+  "description": "Personal Claude Code plugin with guardrail hooks.",
+  "author": { "name": "Marcus Belcastro" }
+}
