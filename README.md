@@ -25,7 +25,7 @@ To update later:
 | --- | --- | --- |
 | `block-rm-recursive.sh` | `rm -r`, `rm -rf`, `rm --recursive` | `rmdir` |
 | `block-terraform-apply.sh` | `terraform apply` | User runs it manually |
-| `block-aws-cli.sh` | `aws ...` | [AWS MCP server](https://docs.aws.amazon.com/agent-toolkit/latest/userguide/what-is-agent-toolkit.html) |
+| `block-aws-cli.sh` | `aws ...` (except `aws agent-toolkit ...`) | [AWS MCP server](https://docs.aws.amazon.com/agent-toolkit/latest/userguide/what-is-agent-toolkit.html) |
 
 ## Details
 
