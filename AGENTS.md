@@ -11,16 +11,6 @@ This repository is a Claude Code plugin. It is for personal and work use.
 - `hooks/hooks.json`: The hook registration.
 - `hooks/scripts/`: The hook scripts. `lib.sh` contains shared functions.
 
-## Hooks
-
-The hooks stop dangerous Bash commands before they run:
-
-- `rm -r`. Use `rmdir`.
-- `terraform apply`. The user must run it manually.
-- The AWS CLI. Use the AWS MCP server.
-
-A hook blocks a command with exit code 2. It writes the reason to stderr.
-
 ## Rules
 
 - The scripts must operate on Linux and macOS. Use POSIX `grep -E` syntax. Do not use GNU-only flags.
